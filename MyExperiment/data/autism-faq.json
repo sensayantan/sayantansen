@@ -1,7 +1,7 @@
 {
   "meta": {
     "model": "BAAI/bge-small-en-v1.5",
-    "generated": "2026-11-01",
+    "generated": "2026-12-02",
     "document_count": 1899,
     "counts": {
       "pubmed": 1499,
@@ -43,14 +43,14 @@
           "venue": "Journal of molecular neuroscience : MN"
         },
         {
-          "score": 0.792,
-          "title": "Unraveling the Genetic and Molecular Architecture of Autism Spectrum Disorder: Implications for Clinical Genetics and Genomic Diagnostics.",
-          "text": "Autism spectrum disorder (ASD) is a neurodevelopmental condition that occurs in early childhood, characterized by a broad range of clinical manifestations and impairments in social communication. It represents one of the most prevalent neurodevelopmental disorders, affecting approximately 1% of the general population. The phenotypic heterogeneity of ASD arises from different genetic causes, including chromosomal abnormalities, copy number variants (CNVs), and single-nucleotide variants (SNVs), which may occur as de novo or inherited events. Moreover, the polygenic and multifactorial nature of ASD, together with epigenetic regulation and environmental influences, contributes substantially to its complex genetic architecture. Molecular diagnosis remains challenging and relies on multiple genomic approaches, such as array comparative genomic hybridization (array-CGH), whole-exome sequencing (WES), and whole-genome sequencing (WGS); however, the diagnostic yields of these methods remain limited, reflecting the complexity of ASD's genetic architecture. Notably, ASD-associated genes converge on key biological pathways, particularly those involved in transcriptional regulation, chromatin remodeling, synaptic function, and neuronal signaling. These include well-established risk genes such as CHD8, ADNP, ARID1B, SHANK3, SYNGAP1, SCN2A, GRIN2B, FOXP1, and DYRK1A, among others. This review summarizes the current knowledge on the genetic basis of ASD, highlighting key aspects of its complex genetic architecture. By integrating evidence from major clinical and research databases, it provides a clearer understanding of the underlying mechanisms, supporting improved diagnosis and future research and therapeutic strategies.",
-          "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41977462/",
-          "publication_date": "2026-04-04",
-          "authors": "Treccarichi S, Vinci M, Virgillito M et al.",
-          "venue": "International journal of molecular sciences"
+          "score": 0.791,
+          "title": "Genetic Contributions to Autism Spectrum Disorders",
+          "text": "Conditions: Autism Spectrum Disorder, Autism, Asperger's Syndrome, Pervasive Developmental Disorder. This study is working towards gaining a better understanding of the genetic and environmental factors involved in autism spectrum disorders (ASD), which includes autism, pervasive developmental disorder (PDD), and Asperger's syndrome. The investigators hope that information gained from this study will lead to new ways of diagnosing and treating ASDs.",
+          "source": "clinicaltrials",
+          "source_url": "https://clinicaltrials.gov/study/NCT01160783",
+          "publication_date": "2007-04",
+          "authors": "Boston Children's Hospital",
+          "venue": "ClinicalTrials.gov"
         }
       ]
     },
@@ -68,16 +68,6 @@
           "venue": "European journal of pediatrics"
         },
         {
-          "score": 0.76,
-          "title": "Immunological Explanations for Autism Initiation From Inflammation and Neurotoxins.",
-          "text": "Autism initiation has been associated with genetic vulnerabilities, disruption of gastrointestinal microbes (gut dysbiosis), chemical and neurotoxin damage, maternal infections, allergies or autoimmune diseases. Ingested neurotoxin barriers protecting the central nervous system of a fetus or child include the gastrointestinal wall of the mother or child and the fetus or child's blood-brain barrier. Inflammation from gut dysbiosis or inflammation from other causes can decrease protections provided by the gastrointestinal wall and the blood-brain barrier, allowing neurotoxins to reach the fetus or child's brain. Postnatal gut dysbiosis can potentially increase inflammation to facilitate neurotoxin penetration of a child's brain. Chemical pollutants and neurotoxins continue to increase and include aluminum, mercury, lead, arsenic, cadmium, organophosphates, organochlorines, bacterial toxins and fungal mycotoxins. Gut dysbiosis can increase neurotoxin concentrations within a fetal or child's brain, potentially initiating neurodevelopmental damage to cause autism. There are three possible scenarios initiating autism. These scenarios include inflammation and neurotoxin access to fetal brains within the prenatal neurodevelopment period, inflammation and neurotoxin access to child brains within the postnatal neurodevelopment period, or a two-stage neurotoxin access to brains within the prenatal and postnatal neurodevelopment periods. In summary, a comprehensive explanation for autism causation by several distinct pathways is discussed.",
-          "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41986249/",
-          "publication_date": "2026-04",
-          "authors": "Roe K",
-          "venue": "APMIS : acta pathologica, microbiologica, et immunologica Scandinavica"
-        },
-        {
           "score": 0.748,
           "title": "Toward an immunological classification of autism spectrum disorder: A PRISMA-ScR-compliant scoping review.",
           "text": "Autism Spectrum Disorder (ASD) is a heterogeneous neurodevelopmental condition increasingly linked to disturbances in immune signaling and neuroimmune cross-talk. This PRISMA-ScR-guided scoping review synthesizes contemporary evidence to propose a structured immunological classification of ASD comprising six immune-related subtypes: immune overactivation, immune deficiency, autoimmunity-linked ASD, gut-immune axis dysregulation, post-infectious or immune-triggered onset patterns, and maternal immune activation. Each subtype is defined by characteristic neuroimmune features - including cytokine imbalances, aberrant microglial activation, altered microbiome-immune communication, and prenatal immune priming - reflecting distinct biological pathways through which immune dysfunction may influence neurodevelopment. Based on 42 mapped sources identified through a search strategy that primarily emphasized literature published between 2020 and 2025, while incorporating selected foundational earlier studies through citation chaining when necessary for conceptual and mechanistic context, and spanning human clinical and epidemiological studies, animal models, and integrative neuroimmune reviews, this synthesis identifies candidate biomarkers and immune signatures relevant to each subtype, including systemic and CNS-localized inflammation, autoantibodies, disrupted gut-immune-brain pathways, and maternal cytokine profiles. The framework also clarifies ongoing debates by distinguishing immune-mediated vulnerability and timing-dependent unmasking of susceptibility from assumptions of direct causation regarding environmental or infectious exposures. Conceptualizing ASD along immune-related subtypes provides a foundation for precision-based diagnostic and therapeutic approaches, highlighting opportunities for targeted immunomodulation, microbiome-informed interventions, and biomarker-driven stratification, thereby advancing translational efforts at the interface of immunology, neuroscience, and developmental psychopathology.",
@@ -86,6 +76,16 @@
           "publication_date": "2026-08",
           "authors": "Al-Salihy AAS",
           "venue": "Journal of neuroimmunology"
+        },
+        {
+          "score": 0.736,
+          "title": "Knowledge and Misinformation Regarding Autism Risk Factors in a Survey of US Adults.",
+          "text": "Importance: With the rise of misinformation about autism risk, including recent statements from US government officials, the extent to which the public understands environmental autism risk factors is not known. Objective: To characterize beliefs about autism risk factors among US adults and identify characteristics influencing these beliefs. Design, Setting, And Participants: This cross-sectional survey study used data from an internet-based survey of adults aged 18 years or older residing in all 50 US states and the District of Columbia and was administered between December 18, 2025, and January 27, 2026. Multiple regression models assessed sociodemographic and other individual characteristics, including political affiliation and trust in institutions, for association with endorsement of misinformed beliefs. Main Outcomes And Measures: The primary outcome was endorsement of individual risk factors, scored on a 5-point Likert scale from definitely false to definitely true. Results: Of the 30 388 adults who completed the survey, 100 did not provide an answer to the childhood vaccination item, leaving 30 288 in the analysis. Among the 30 288 participants (mean [SD] age, 46.6 [15.9] years), 13 702 (45.2%) identified as men, 16 393 (54.1%) as women, and 193 (0.6%) as nonbinary. The most commonly endorsed cause was genetic factors (20 380 of 30 254; unweighted, 67.4%; weighted, 66.7%), an evidence-based risk factor. However, 8370 of 30 288 (unweighted, 27.6%; weighted, 26.6%) endorsed childhood vaccinations and 7140 of 30 211 (unweighted, 23.6%; weighted, 23.1%) endorsed acetaminophen in pregnancy as autism risk factors. In regression models, endorsement of vaccine-autism risk beliefs was greatest among adults aged 35 to 44 years (vs 18 to 24 years, adjusted odds ratio [aOR], 1.64; 95% CI, 1.44-1.86) and lowest among those aged 65 years and older (aOR, 0.64; 95% CI, 0.55-0.74). Endorsement was also associated with men (aOR, 1.26; 95% CI, 1.19-1.34), African American or Black race (compared with White race, aOR, 1.25; 95% CI, 1.15-1.35), Hispanic ethnicity (aOR, 1.13; 95% CI, 1.03-1.24), and strength of Republican political affiliation (strong Republican vs strong Democrat, aOR, 3.83; 95% CI, 3.47-4.24). More frequent social media use was associated with lower odds of endorsing misinformation (multiple times daily vs less than weekly, aOR, 0.72; 95% CI, 0.66-0.78). Conclusions And Relevance: Results of this survey study suggest that non-evidence-based beliefs about autism risk were prevalent among US adults and were strongly associated with sociodemographic differences and political affiliation. Limiting public health impact of such non-evidence-based information will likely require targeted interventions that recognize the heterogeneity of such beliefs.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42993537/",
+          "publication_date": "2026-11-06",
+          "authors": "Perlis RH, Santillana M, Baum MA et al.",
+          "venue": "JAMA health forum"
         },
         {
           "score": 0.73,
@@ -133,14 +133,14 @@
           "venue": "Revista brasileira de epidemiologia = Brazilian journal of epidemiology"
         },
         {
-          "score": 0.773,
-          "title": "Autism Spectrum Disorder Incidence by Age and Sex in a US Health Care System, 2016 to 2024.",
-          "text": "Importance: Despite the increasing prevalence of autism spectrum disorder (ASD) in the US, underlying temporal trends in newly recorded diagnoses remain poorly understood. Objective: To evaluate age- and sex-specific incidence trends of ASD from 2016 to 2024 and quantify the temporal patterns before and after the COVID-19 pandemic and diagnostic substitution. Design, Setting, And Participants: This retrospective cohort study used electronic health record data from a large US health care system. Analyses were conducted from October to December, 2025. The study population included 171 134 participants (stratified as children [0-9] years, adolescents [10-18] years, and adults [\u226519] years) who maintained continuous engagement with the health care system, defined as having at least 1 clinical encounter annually from 2016 to 2024. Main Outcomes And Measures: The primary outcome was the annual incidence of newly recorded diagnoses of International Statistical Classification of Diseases and Related Health Problems, Tenth Revision (ICD-10) codes F84.0 and F84.5. Temporal trends were analyzed using joinpoint regression to calculate annual percentage changes (APCs) and identify significant inflection points. Results: Among 171 134 participants (mean [SD] age, 26.78 [16.38], 63.8% female), females received autism diagnoses a mean (SD) of 3.4 years later than males (age at diagnosis, 15.7 years for female individuals vs 12.3 years for male individuals; P < .001). Male autism incidence remained stable or declined 2016 to 2024; female incidence increased significantly post-2020 (APC, 19.0%; 95% CI, 12.1% to 33.4%). In the pediatric cohort, decreasing annual incidence among males (APC, -2.0%; 95% CI, -3.7% to -0.3%; to APC, -2.0%, 95% CI, -3.7% to -0.3%) alongside increasing incidence for females since 2020 (APC, 17.4; 95% CI, 9.0% to 45.3%). In adolescent males, incidence declined from 2016 to 2018 (APC, -29.6%; 95% CI, -48.9% to -1.2%), and stabilized from 2018 to 2024. In adolescent females, autism incidence increased significantly between 2020 and 2024 (APC, 22.3%; 95% CI, 6.1% to 62.8%). In adult males, autism incidence showed a downward trend in the 2016 to 2024 period, while in adult females, the APC from 2016 to 2024 was positive, but the finding was not statistically significant (APC, 8.0%; 95% CI, -0.9% to 20.0%). Conclusions And Relevance: In this cohort study, ASD diagnoses increased disproportionately among females after 2020 while remaining stable or declining among males. These patterns suggested that increasing ASD prevalence reflected improved identification of historically underrecognized presentations rather than a uniform population-level increase. These findings highlight the need for screening strategies that address sex-specific presentations.",
-          "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42485038/",
-          "publication_date": "2026-07-01",
-          "authors": "Messias E, Casanova E, Huang R et al.",
-          "venue": "JAMA network open"
+          "score": 0.774,
+          "title": "Autism in Adult Patients and the Effects on Caregivers",
+          "text": "Conditions: Autism. Background: The number of adults with autism is expected to rise significantly in the near future, due to two main reasons: First, a dramatic increase in the estimates of the prevalence of autism starting in the mid 1980s; Second, the clinical diagnosis of autism was first introduced during the 1950s, and those diagnosed with autism back then are only now entering middle age. Few studies, however, have focused on the outcomes of adult autistic individuals, and very little is known about the course of autism in adulthood and on the familial burden resulting from caring for an autistic adult. We therefore propose to study adult outcomes in autism, and to examine the influence of raising an autistic individual on the parents. Working hypothesis and aims: The primary objectives of the study are: 1. Determine clinical status and functioning of autistic adults. 2. Study the influence of raising and caring for an individual with autism on the well-being of the parents.",
+          "source": "clinicaltrials",
+          "source_url": "https://clinicaltrials.gov/study/NCT00367107",
+          "publication_date": "2008-08",
+          "authors": "Sheba Medical Center",
+          "venue": "ClinicalTrials.gov"
         }
       ]
     },
@@ -156,6 +156,16 @@
           "publication_date": "2026-11",
           "authors": "Hung YR, Hou YM, Iao LS et al.",
           "venue": "Autism : the international journal of research and practice"
+        },
+        {
+          "score": 0.714,
+          "title": "Pediatric Early Autism Recognition System: PEARS",
+          "text": "Conditions: Autism Spectrum Disorder. Phase: NA. The goal of the study is to assess a new autism evaluation model that would include the addition of a Level-2 autism screener, the Rapid Interactive Screening Test for Autism in Toddlers (RITA-T), to the developmental screening already done by the child's pediatrician. The study hypotheses: 1. The PEARS intervention will show high feasibility to primary care physicians (PCPs) and patient families. 2. The PEARS intervention will lead to increased parent activation around autism diagnosis.",
+          "source": "clinicaltrials",
+          "source_url": "https://clinicaltrials.gov/study/NCT05153551",
+          "publication_date": "2022-01-27",
+          "authors": "University of Michigan",
+          "venue": "ClinicalTrials.gov"
         },
         {
           "score": 0.707,
@@ -176,16 +186,6 @@
           "publication_date": "2026-07-16",
           "authors": "Ai D, Hu B, Wei Q et al.",
           "venue": "BMC psychiatry"
-        },
-        {
-          "score": 0.699,
-          "title": "A Pilot Study to Develop a Behavior-based Screening Protocol for Early Diagnosis of Autism Spectrum Disorders",
-          "text": "Conditions: ASD. This study aims to collect basic data to develop a tool for early screening of autism spectrum disorder (ASD) in children and adolescents through eye tracking and motion analysis.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT06339359",
-          "publication_date": "2024-03-01",
-          "authors": "Bundang CHA Hospital",
-          "venue": "ClinicalTrials.gov"
         }
       ]
     },
@@ -193,44 +193,44 @@
       "question": "How effective is parent-mediated early intervention?",
       "results": [
         {
-          "score": 0.803,
-          "title": "Effectiveness of Parent-Mediated Intervention Combined With Positive Behavioral Support on Challenging Behaviors and Parenting Stress Among Children With Autism.",
-          "text": "Conditions: Autism Spectrum Disorder. Phase: NA. This study aims to evaluate the effectiveness of a parent-mediated intervention combined with Positive Behavioral Support (PBS) in reducing challenging behaviors among children with autism and decreasing parenting stress in South Punjab, Pakistan. By equipping parents with PBS techniques, the intervention seeks to identify and manage behavioral triggers, thereby improving child behavior and reducing caregiver strain. There is a growing need for culturally adapted intervention programs in local languages such as Urdu and Seraiki, tailored to the socio-cultural context of Pakistani families. This study addresses this gap by providing indigenous evidence on a dual-component intervention (Parent-Mediated Intervention + PBS) designed specifically for the family structure and caregiving practices in South Punjab.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT07570550",
-          "publication_date": "2026-01-01",
-          "authors": "Islamia University of Bahawalpur",
-          "venue": "ClinicalTrials.gov"
-        },
-        {
-          "score": 0.782,
-          "title": "Comparative Efficacy of Self-directed & Therapist-assisted Telehealth Parent Training Intervention for Children With ASD",
-          "text": "Conditions: Autism Spectrum Disorder. Phase: NA. The specific objectives of this project are to conduct a randomized control trial to examine the effect of a novel, telehealth parent training intervention for children with autism spectrum disorder (ASD), ImPACT Online, on parent and child outcomes. The investigators will compare the benefits of the self-directed and therapist-assisted delivery formats, and examine moderators and mediators of treatment outcomes. The investigators anticipate that both the self-directed and therapist-assisted models of ImPACT Online will be effective methods for teaching parents to use evidence-based intervention strategies and for increasing parent self-efficacy compared to a web-based information control group. Participants will be randomly assigned to one of three groups. One-third of participants will be in the therapist-assisted group; one-third will be in the self-directed group; and one-third will be in a web-based information control group.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT02721381",
-          "publication_date": "2015-03-01",
-          "authors": "Michigan State University",
-          "venue": "ClinicalTrials.gov"
-        },
-        {
-          "score": 0.779,
-          "title": "Parent-implemented Social Communication Treatment in Preschool Children With Autism Spectrum Disorder",
-          "text": "Conditions: Autism Spectrum Disorder, Autism, Social Communication, Speech Therapy, Parenting. Phase: NA. An accumulation of research evidence has pointed to parent-implemented communication treatment as effective in reducing the severity of social communication deficits in preschool children with ASD. Despite even high-quality evidence, real-world translation to clinical practice remains challenging, especially for children from lower-income families, for two reasons. First, the treatment outcome is highly variable despite study-level efficacy data, most likely due to unique child and parent factors that make treatment response uneven across individual children. Second, the cost of intervention with the largest effect sizes remains high due to its one-on-one format. With the overarching goal to reduce cost and to increase treatment effectiveness at the individual-child level, this project will conduct a randomized controlled trial (RCT) to compare the effectiveness of two options for intervention to address two specific objectives. The investigators will first ascertain whether parent-implemented communication treatment taught by a speech therapist in an Individual (one-on-one) format is more effective than treatment taught in a Group format (up to 8 families learning together) at the study level. The Individual format is at least 4 times more expensive than the Group format; its relative treatment effect must be empirically ascertained to justify its cost. The investigators will then evaluate what combinations of parent and child behavioral and neural factors determine which format of intervention is likely to be more effective at the individual-child level. It is likely that not all families require the more costly Individual format of intervention. Machine-learning analytics with cross-validation will be used in constructing predictive models of treatment response, which will increase the likelihood of these models being generalizable to new patients. This study will be among the first examples of fulfilling the promise of Precision Medicine in providing guidance to patients and families with developmental disorders not about whether to receive intervention but which option for intervention to receive in the context of multiple options. This predict-to-prescribe approach of ASD intervention will likely lead to a paradigm shift in clinical practice and ultimately result in lowering the overall cost and increasing the effectiveness of intervention for children with ASD as individuals.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT05455411",
-          "publication_date": "2022-07-01",
-          "authors": "Chinese University of Hong Kong",
-          "venue": "ClinicalTrials.gov"
-        },
-        {
-          "score": 0.777,
-          "title": "Predictors of Parent Engagement in Part C Early Intervention for Autism: The Role of Single Parenthood and Initial Motivation.",
-          "text": "Parent engagement in early intervention supports child progress but is variable in community settings and understudied in autism populations. Prior studies have examined attendance and homework completion rather than parent participation engagement-active, independent, and responsive contribution to treatment-and it is unclear how these distinct engagement measures are related. This study examined how observationally-coded parent participation engagement during early intervention sessions, between-session practice, and attendance were interrelated in addition to the influence of sociodemographic (marital status, minoritized racial/ethnic identity, and education) and psychological characteristics (stress, self-efficacy, and motivation) on engagement. The sample included 164 parents of toddlers (16-34 months) with an autism diagnosis or early autism indicators (i.e. social communication delays) receiving services through the publicly funded Part C Early Intervention system in the United States, which serves children under 36 months with developmental delays and disabilities. Observed parent participation engagement, parent-reported between-session practice, and attendance were not significantly correlated. Only marital status significantly predicted observed parent participation engagement, such that single parents exhibited lower parent participation engagement. Low motivation predicted lower parent-reported between-session practice. No parent characteristics predicted session attendance. Results suggest that early intervention providers should consider multiple aspects of parent engagement that are influenced by different parent characteristics when assessing and promoting engagement to support child progress.Lay AbstractParent engagement in early intervention for autism supports child progress but often varies in the community. Most research studies of parents' engagement in intervention have examined attendance and homework completion rather than active and independent contribution to treatment during intervention sessions (e.g. participating in practice activities, sharing perspectives about at-home practice). In addition, little research has examined parent engagement in early intervention for autism, which may be higher compared to broader child psychotherapy since parents typically report high satisfaction with early intervention. To address these gaps, we examined how active engagement observed and scored by trained researchers in video-recorded early intervention sessions, parent report of how often they practice intervention strategies at home, and session attendance were related to each other. We also examined how parents' personal (marital status, racial/ethnic identity, and education) and psychological characteristics (stress, self-efficacy, and motivation) influenced their active engagement, at-home practice, and attendance. Our sample included 164 parents of toddlers with an autism diagnosis or showing early signs of autism participating in the United States publicly funded early intervention system. We found that active engagement, at-home practice, and attendance were not related. While most parent characteristics did not influence active engagement, single parents showed lower engagement during intervention sessions. In addition, parents who reported lower motivation to change their parenting behavior reported less at-home practice. No parent characteristics influenced their session attendance. Our results suggest that active engagement, at-home practice, and attendance may represent different aspects of parent engagement. To assess and increase parent engagement in community early intervention for autism, clinicians should consider multiple signs of engagement and the influence of various parent characteristics.",
+          "score": 0.776,
+          "title": "Through Parents' Eyes: Perspectives on Child Development and Family Experience During ESDM Intervention.",
+          "text": "Early intensive intervention for autistic children aims to support developmental progress in social and communication domains. Although outcomes are typically assessed using standardized measures of child development, parental perspectives during early intervention remain largely understudied. Here, we examined parental perceptions after 6 months of intensive Early Start Denver Model (ESDM) intervention. Participants were parents of 104 autistic children aged 1.3-3.5 years enrolled in an individualized therapist-delivered ESDM intervention following diagnosis confirmation. Child development was assessed at entry (baseline) and 6 months later (follow-up). At follow-up, parents completed an 18-item questionnaire capturing their perceptions of child progress across twelve domains as well as changes in parenting skills, personal well-being, and family life. Descriptive analyses, item-level correlations, and principal component analysis (PCA) were conducted to identify underlying components. Parents generally indicated improvements across all domains, with aggravation rarely reported. PCA revealed three intercorrelated components (Social Communication, Nonverbal Social Engagement, and Positive Parental Experience), each showing distinct associations with child or parent measures. Parental perceptions of child development were strongly correlated with standardized developmental assessments, particularly in social communication. While parents also reported enhanced parenting skills and positive personal and familial impacts, these experiences were not associated with child developmental gains but with parental education and the number of siblings in the household. These findings underscore the importance of integrating parental perspectives alongside clinical assessments when evaluating early intervention outcomes. Future research should investigate how parental perceptions evolve over longer periods and how they may inform family-centered care and post-intervention support.",
           "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41928551/",
-          "publication_date": "2026-05",
-          "authors": "Tokish H, Ingersoll B, RISE Research Network",
-          "venue": "Autism : the international journal of research and practice"
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42500921/",
+          "publication_date": "2026-09",
+          "authors": "Latr\u00e8che K, Journal F, Godel M et al.",
+          "venue": "Autism research : official journal of the International Society for Autism Research"
+        },
+        {
+          "score": 0.776,
+          "title": "Implementing a parent-mediated intervention for toddlers with ASD within the Chinese child healthcare system: a real-world study.",
+          "text": "Background: Behavioural interventions remain the cornerstone of evidence-based practice for addressing the core symptoms of autism spectrum disorder (ASD). The Skill Training Program for Parents with ASD Children (STPAC) is a group intervention programme for parents and the first parent-mediated intervention programme developed by Chinese clinical practitioners. This study was conducted to evaluate the feasibility and effectiveness of STPAC within the context of routine child healthcare services in China. Methods: This is a real-world, multi-site implementation study employed a single-arm, pre-post design. Between July 2023 and June 2025, 128 families of toddlers (aged 18-54 months) with suspected or diagnosed ASD were enrolled from two child healthcare settings. Participants received the 8-week, group-based parent training programme, which integrated didactic lessons, video modelling and individualised coaching. Outcomes were assessed at baseline and post-intervention using parent-reported measures: the Knowledge of Autism Intervention Questionnaire (KAIQ), the Communication and Symbolic Behavior Scales Developmental Profile (CSBS DP) and the Parenting Stress Index-Short Form (PSI-SF). Statistical analysis included paired-samples t-tests to evaluate within-group changes, with effect sizes (Cohen's d) calculated to quantify the magnitude of improvement. Results: Parental knowledge of autism intervention strategies increased substantially (mean improvement=6.26 points, p<0.001; d=1.17). Child communication and symbolic skills also improved, with the CSBS DP total score rising from 35.30 to 40.88 (p<0.001; d=0.99), representing an overall improvement rate of 85.7%. Furthermore, parenting stress decreased from clinically significant to normal levels (mean reduction=3.70 points, p=0.005). The intervention was equally effective across diverse family demographics, and baseline child communication ability was the strongest predictor of post-intervention gains. Conclusions: Despite an attrition rate of approximately 30%, STPAC demonstrated feasibility as a parent-mediated intervention delivered by trained local clinicians within routine child healthcare settings. Participation in the programme was associated with improvements in parental knowledge, child social communication and parenting stress. These findings provide preliminary evidence supporting the potential of STPAC to expand access to early ASD intervention, though confirmation in a randomised controlled trial is warranted.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42527107/",
+          "publication_date": "2026-07-29",
+          "authors": "Li H, Long X, Huang X et al.",
+          "venue": "BMJ paediatrics open"
+        },
+        {
+          "score": 0.773,
+          "title": "A nonrandomised feasibility evaluation of a home\u2011based intervention for parents of adolescents with learning disabilities, with or without autism.",
+          "text": "Unlabelled: This study aims to determine the feasibility and acceptability of delivering ACHIEVE-a home\u2011based, parent\u2011coached OT/SLT intervention-in everyday UK practice and to describe recruitment/retention, data completeness, working alliance, delivery logistics, and exploratory changes in parent\u2011reported functional, behavioural, communication and stress outcomes. Single\u2011arm, non\u2011randomised feasibility study aligned with CONSORT pilot/feasibility guidance. Thirty\u2011six families of adolescents (11-19 years) with moderate-severe learning disabilities (many also autistic) were recruited via three special schools. Individually tailored OT/SLT sessions focussed on parent\u2011nominated goals in self\u2011care/daily living, communication, and behaviour. Hybrid delivery (home visits + secure video); feasibility and acceptability were primary outcomes; exploratory secondary outcomes included DBC, HSQ, APSI, COPM, and GAS. Recruitment via schools was via a convenience sample (36 families). Attendance was high (159/190 sessions; 83.7%) with 99 home and 59 video sessions. Endpoint data were obtained for 22 families. Parents reported strong alliance (WAI median 89.5, IQR 73.0-91.0). Exploratory signals suggested improvement: DBC T\u2011score - 3.90 (p = 0.004; n = 19); HSQ mean severity - 0.71 (p = 0.018; n = 19); APSI total - 6.80 (p = 0.046; n = 20). COPM median change + 3.0 (performance) and + 4.0 (satisfaction) (both p < 0.001; n = 17). GAS modelling suggested dose effects: ~ 7 sessions linked to ~ 80% probability of achieving expected goals, and ~ 10 to exceeding them (n = 31). Conclusion: ACHIEVE was feasible and acceptable in UK practice with high engagement and manageable data collection. Dose-response signals and alliance strength support a minimum session count and continued coaching emphasis. Findings inform outcome selection, dose, and schedules for a definitive trial; clinical changes remain exploratory. What Is Known: \u2022 Adolescents with learning disabilities (often with co-occurring autism) and their families struggle to access practical home\u2011based support; robust evidence is limited. \u2022 Family\u2011centred, parent\u2011coached allied\u2011health interventions are promising but under\u2011studied for adolescents and in home/hybrid formats. What Is New: \u2022 ACHIEVE-a home\u2011based Occupational therapy/Speech & Language Therapy, parent\u2011nominated goal programme-proved feasible and acceptable with strong therapeutic alliance for families of adolescents with learning disabilities with or without autism. \u2022 Exploratory improvements and a dose signal (~7-10 sessions) guide scheduling and outcomes for a future comparative trial.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42469481/",
+          "publication_date": "2026-07-17",
+          "authors": "Absoud M, Rush C, Mackey L et al.",
+          "venue": "European journal of pediatrics"
+        },
+        {
+          "score": 0.772,
+          "title": "Effects of Parent-Mediated Intervention on Restricted and Repetitive Behaviors in Children With ASD",
+          "text": "Conditions: Autism Spectrum Disorder. Phase: NA. Our primary aim in the study is to investigate the effect of an online group-based 8-week parent-mediated intervention program targeting social communication on restrictive repetitive behaviors. Our second aim is to investigate the factors affecting the change in restrictive repetitive behavior. Our hypotheses are that after completing the 8-week online group-based parent-mediated intervention program, the participants' social interaction skills will increase, their restrictive repetitive behaviors will decrease, and their emotion regulation problems will decrease.",
+          "source": "clinicaltrials",
+          "source_url": "https://clinicaltrials.gov/study/NCT05960981",
+          "publication_date": "2022-03-12",
+          "authors": "Sabri Herg\u00fcner",
+          "venue": "ClinicalTrials.gov"
         }
       ]
     },
@@ -268,14 +268,14 @@
           "venue": "Brain & development"
         },
         {
-          "score": 0.73,
-          "title": "Assessment of Autism Spectrum Disorder in Gender-Diverse Populations: A Systematic Review and Meta-Analysis.",
-          "text": "Purpose: This review aimed to determine how autism spectrum disorder (ASD) and autistic traits are assessed in gender-diverse populations. Methods: Following the Preferred Reporting Items for Systematic reviews and Meta-Analyses 2020 guidelines, we conducted a systematic review and meta-analysis of studies published from January 2013 in English or French that focused on gender-diverse individuals and reported diagnostic procedures and/or tools used to assess ASD. Only studies involving human participants were included. Reviews, meta-analyses, case reports, editorials, posters, and conference abstracts were excluded. Two independent reviewers screened records and extracted data using a standardized form, including study design, sample characteristics, diagnostic instruments, and assessment procedures. Data were synthesized qualitatively, and pooled prevalence estimates were calculated using random-effects meta-analysis when appropriate. Methodological quality and risk of bias were assessed using the Joanna Briggs Institute tools for analytical cross-sectional studies and for case-control studies. Results: Twenty-eight studies met the inclusion criteria. Eighteen assessed ASD diagnoses; only six (33%) used robust diagnostic criteria, identifying 100 participants with a confirmed ASD diagnosis (5.4%) among 1855 participants. Other studies relied mainly on self-report or screening instruments. Twenty-three studies examined the broader autism phenotype using 13 different tools. The pooled prevalence of robust ASD diagnosis was 12% (95% confidence interval [CI] = 7%-19%), and broader autism phenotype prevalence was 24% (95% CI = 17%-33%). Conclusions: Few studies met clinical gold standards. Elevated prevalence estimates may reflect methodological variability and barriers to appropriate evaluation. Training in both ASD and gender diversity is essential for inclusive and accurate diagnostic practices.",
+          "score": 0.739,
+          "title": "Mental Health Treatment Gaps in Autistic Boys and Girls Across Childhood and Adolescence: Implications for Psychiatric-Mental Health Nursing.",
+          "text": "Problem: Many autistic children have co-occurring psychiatric conditions, yet some do not receive mental-health services their caregivers say they need. We examined unmet care by age and sex, with a closer examination of adolescent girls. Methods: We pooled 2020-2024 National Survey of Children's Health data. The analytic cohort included 45,721 children ages 3-17 with current anxiety, depression, ADHD, or behavioral/conduct problems (6470 autistic; 39,251 non-autistic). Survey-weighted models adjusted for age, race/ethnicity, public insurance, and poverty. Findings: Across ages 3-17, autism was associated with unmet care in boys (aOR, 1.57; 95% CI 1.22-2.02; p < 0.001) and girls (aOR, 1.63; 95% CI 1.09-2.42; p = 0.016). Age-stratified associations were significant in younger boys (aOR, 1.79) and adolescent girls (aOR, 2.34), but not younger girls or adolescent boys. Among autistic adolescents, girls had higher adjusted odds than boys (aOR, 1.79; p = 0.011). Nearly one in eight autistic adolescent girls (12.4%) reported unmet care. Conclusions: Unmet mental-health care was especially common among autistic adolescent girls, although younger autistic boys also showed an important disparity. Nurses should ask whether needed services were obtained, follow up on unsuccessful referrals, and help families establish care.",
           "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42861853/",
-          "publication_date": "2026",
-          "authors": "Gloanec C, Bonazzi G, Boughanmi ME et al.",
-          "venue": "LGBT health"
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/43038268/",
+          "publication_date": "2026-11",
+          "authors": "Nguyen AA, Jamal MM, Nguyen DL",
+          "venue": "Journal of child and adolescent psychiatric nursing : official publication of the Association of Child and Adolescent Psychiatric Nurses, Inc"
         }
       ]
     },
@@ -291,16 +291,6 @@
           "publication_date": "2026-12",
           "authors": "Mazurek MO, Smith JV, Kiernan B et al.",
           "venue": "Sleep medicine"
-        },
-        {
-          "score": 0.852,
-          "title": "Sleep as a viable target for early intervention in children with autism spectrum disorder: A narrative review informed by a systematic literature search.",
-          "text": "Autism spectrum disorder (ASD) is a neurodevelopmental condition marked by communication and social challenges, and repetitive behaviors. Early integrated developmental and behavioral interventions are recommended, ideally during peak brain development at ages 2-4. Sleep problems are common in autistic children and may appear before diagnosis. This narrative review, informed by a systematic literature search, examines how sleep disturbances affect neurodevelopment in young children with ASD and whether treatment of sleep problems may enhance response to developmental intervention. We conducted a systematic literature search on developmental trajectories AND autism AND/OR intervention AND/OR sleep (Scopus, PubMed, Scholar, Jan 2015-Jan 2026) with focus on early development and intervention (age 2-5 years) in children with ASD. Sleep is essential for brain development, learning, memory, and emotional regulation. Insufficient sleep hinders intellectual growth and adaptive skills, reducing the effectiveness of speech, language, and behavioral interventions. Extending sleep-through behavioral strategies or medications like prolonged-release melatonin-can improve educational outcomes and adaptive behavior in young children with ASD. Addressing sleep issues promptly when ASD is diagnosed or suspected may improve developmental outcomes and enhance intervention effectiveness.",
-          "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41946036/",
-          "publication_date": "2026-06",
-          "authors": "Bruni O, Mammarella V, Breda M et al.",
-          "venue": "Sleep medicine reviews"
         },
         {
           "score": 0.852,
@@ -321,6 +311,16 @@
           "publication_date": "2026-08",
           "authors": "Mammarella V, Breda M, De Gennaro L et al.",
           "venue": "Sleep medicine reviews"
+        },
+        {
+          "score": 0.838,
+          "title": "Sleep Disturbances and Behavioural Phenotypes in Children With Autism Spectrum Disorder: A Comparative Study With Typically Developing Peers.",
+          "text": "Objectives: The primary objective of this study was to investigate the relationship between different types of sleep problems and specific behavioural difficulties in children and adolescents with autism spectrum disorder (ASD), compared with typically developing children (TDC). Method: We compared 40 children and adolescents with ASD and normal intellectual functioning with 50 TDC using the Sleep Disturbance Scale for Children (SDSC), the Conners' Parent Rating Scale-Revised Short (CPRS-RS) and the Repetitive Behaviour Scale-Revised (RBS-R). Results: Participants with ASD had significantly higher scores on CPRS-RS inattention, hyperactivity and stereotyped, self-injurious, compulsive, routine, sameness and restricted behaviours, in addition to higher RBS-R scores. The ASD group also scored higher on the SDSC initiating and maintaining sleep subscale. Correlation analyses demonstrated significant associations between repetitive behaviours and multiple domains of sleep disturbances in the ASD group, whereas no significant correlations remained after Bonferroni correction in the TDC group. Regression analyses revealed that sleep breathing problems were associated with RBS-R Total (\u03b2 = 0.590, p = 0.001); arousal/waking with compulsive behaviours (\u03b2 = 0.394, p = 0.014); and sameness behaviours with both timing (\u03b2 = 0.542, p = 0.012) and overall sleep problems (\u03b2 = 0.516, p = 0.002) in the ASD group. Conclusions: In this study, sameness behaviours, compulsive behaviours and total RBS-R scores were significantly associated with several sleep problems in children and adolescents with ASD. These findings add to the literature demonstrating robust associations between specific types of sleep problems and particular behavioural difficulties in this population.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42087808/",
+          "publication_date": "2026-05",
+          "authors": "Sevincok D, Isik CM, Ozbek MM et al.",
+          "venue": "International journal of developmental neuroscience : the official journal of the International Society for Developmental Neuroscience"
         }
       ]
     },
@@ -338,14 +338,14 @@
           "venue": "Metabolic brain disease"
         },
         {
-          "score": 0.84,
-          "title": "Proteomic Biomarker Tests in Blood Samples from Children with Autism Spectrum Disorder (ASD)",
-          "text": "Conditions: Autistic Disorder. Behavioral testing is the gold standard for diagnosing autism spectrum disorder (ASD). These tests, including ADOS and ADI-R, are subjective, require trained staff to administer, are time-consuming, and can only be administered at a later age. Blood-, urine- or stool-based diagnostic biomarker test for ASD would enable objective early diagnosis, potentially even before clinical symptoms are present, eliminate the need for trained staff and enable early intervention. Such a test would not only conserve money and time but would also provide clues to ASD pathogenesis. To date, no definitive treatment exists for ASD. Most therapies are symptom-focused, generally focusing on behavioral, social and communication skills. Recent works have reported on promising outcomes of mesenchymal stem cell (MSC) treatment of children with ASD. MSCs are multipotent, non-hematopoietic, easily isolatable and expandable stem cells involved in tissue repair, immunomodulatory responses and neuromodulation. MSC treatment of children with ASD has reportedly led to improvements in speech, sociability, eye coordination, balance, cognition and overall well-being. At the base of this approach lies the known plasticity of the human brain and immune system in the early childhood years and the ability of MSCs to modulate atypical inflammatory and immune activities. Assessment of ASD biomarker profiles in children with ASD who have undergone one or more SCT sessions may shed light on the mechanism of action, assist in better defining ASD-specific diagnostic markers and monitor treatment outcomes.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT02168868",
-          "publication_date": "2013-05",
-          "authors": "Benjamin Gesundheit",
-          "venue": "ClinicalTrials.gov"
+          "score": 0.834,
+          "title": "Molecular Diagnostic Biomarkers in Autism Spectrum Disorder: From Multi-Omics Signatures to Precision Therapeutic Targets.",
+          "text": "Autism spectrum disorder (ASD) is a systemic multi-organ condition characterized by profound biological heterogeneity. Clinical management currently faces a bottleneck due to reliance on subjective behavioral phenotyping rather than objective molecular markers. This review synthesizes breakthroughs in ASD diagnostics, moving from a reductionist \"one-size-fits-all\" approach toward an integrative systems biology framework. We evaluate how genetic variants and epigenetic modifications converge on shared pathways, such as synaptic homeostasis and chromatin remodeling. Furthermore, we highlight the diagnostic potential of proteomic and metabolomic signatures, which capture functional states more proximally to the clinical phenotype, including sex-specific metabotypes. The roles of neuroinflammation, oxidative stress, and the gut-microbiota-brain axis are delineated as key contributing factors of pathophysiology. Finally, we propose a roadmap for integrating multi-omics data via machine learning to facilitate early screening and precision therapeutic stratification. By bridging molecular footprints with clinical phenotyping, this synthesis provides a foundation for personalized medicine in neurodevelopmental disorders.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/43029267/",
+          "publication_date": "2026-11-02",
+          "authors": "Zheng Y, Zhao M",
+          "venue": "Molecules (Basel, Switzerland)"
         },
         {
           "score": 0.824,
@@ -373,16 +373,6 @@
       "question": "What research exists on autistic adults?",
       "results": [
         {
-          "score": 0.787,
-          "title": "Interventions for autistic adults: A meta-analysis.",
-          "text": "Objective: The vast majority of autistic adults experience challenges related to co-occurring mental health problems, social cognition, postsecondary education or competitive employment, and other concerns. Services to address these challenges have been identified as a priority for research. This review and meta-analysis were undertaken to determine the clinical impact of interventions for a wide range of concerns for autistic adults. Method: We conducted a preregistered systematic review and meta-analysis of interventions targeting social cognition, mental health, and academic- and transition-related outcomes for autistic adults. Randomized controlled trials and quasi-experimental studies were eligible for inclusion, while single-case and pre-post designs were excluded. We extracted data on participant and intervention characteristics, primary outcome data in 10 domains (e.g., mental health, social cognition), and risk of bias. Results: Thirty-five studies were included (N = 1,631 total participants). Random-effects meta-analyses using robust variance estimation revealed significant small to moderate pooled effect sizes for mental health (k = 16, g = .35, 95% CI [0.19, 0.51], I2 = 18.13%), social cognition (k = 16, g = .45, 95% CI [0.17, 0.74], I2 = 67.77%), and quality of life (k = 8, g = .64, 95% CI [0.14, 1.15], I2 = 80.48%). Meta-analyses of behavioral, cognitive, adaptive, and employment outcomes were nonsignificant. Conclusion: Interventions for autistic adults show promise, often producing small-to-moderate positive outcomes as compared to treatment as usual or waitlist controls. Effects largely align with those seen in the child and adolescent autism literature, despite considerable heterogeneity. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
-          "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41926193/",
-          "publication_date": "2026-03",
-          "authors": "Smith IC, Holmes LG, White SW",
-          "venue": "Journal of consulting and clinical psychology"
-        },
-        {
           "score": 0.782,
           "title": "Autism in adolescence and adulthood.",
           "text": "Landmark descriptions of autism in the 1940s were based on clinical work with children. Research over the subsequent 80 years has largely focused on the experiences and needs of autistic children, with recent neuroimaging and genetic studies contributing significant insights into the developmentally driven neurobiological underpinnings of this condition. However, autism is a lifelong neurodevelopmental condition and adolescence and adulthood introduces new developmental transitions and life experiences that require specific consideration. Together, the articles in this Collection-Autism in Adolescence and Adulthood-highlight the need to understand autistic experiences and neurobiology in adolescence and adulthood through a context-sensitive lens that considers developmentally relevant experiences. Across diverse methodologies, including behavioural, physiological, qualitative, and computational (machine learning), a particular focus is on understanding and supporting emotion regulation, wellbeing and mental health. Collectively, the papers highlight that adolescence and adulthood are periods of autistic development that warrant focussed scientific attention. They also underscore that autistic flourishing in adolescence and adulthood depends on a society that embraces neurodiversity and is committed to meaningful change.",
@@ -393,6 +383,26 @@
           "venue": "Scientific reports"
         },
         {
+          "score": 0.782,
+          "title": "Autism in Adult Patients and the Effects on Caregivers",
+          "text": "Conditions: Autism. Background: The number of adults with autism is expected to rise significantly in the near future, due to two main reasons: First, a dramatic increase in the estimates of the prevalence of autism starting in the mid 1980s; Second, the clinical diagnosis of autism was first introduced during the 1950s, and those diagnosed with autism back then are only now entering middle age. Few studies, however, have focused on the outcomes of adult autistic individuals, and very little is known about the course of autism in adulthood and on the familial burden resulting from caring for an autistic adult. We therefore propose to study adult outcomes in autism, and to examine the influence of raising an autistic individual on the parents. Working hypothesis and aims: The primary objectives of the study are: 1. Determine clinical status and functioning of autistic adults. 2. Study the influence of raising and caring for an individual with autism on the well-being of the parents.",
+          "source": "clinicaltrials",
+          "source_url": "https://clinicaltrials.gov/study/NCT00367107",
+          "publication_date": "2008-08",
+          "authors": "Sheba Medical Center",
+          "venue": "ClinicalTrials.gov"
+        },
+        {
+          "score": 0.773,
+          "title": "Parenting with an Autism Spectrum Disorder",
+          "text": "Conditions: Autism Spectrum Disorder. In many individuals, Autism Spectrum Disorder (ASD) is recognized and diagnosed late in adolescence or even in adulthood, despite the presence of long-standing impairments and distress. One area that has received little attention so far is research and interventions in clinical practice that relate to the experienced realities of parenthood for autistic adults or offer support in this context. The few existing research findings in this field suggest that parents with ASD might face specific challenges. At the same time, there is a lack of empirical research on the experiences autistic adults have with parenthood, whether they perceive a need for specific support services, and, if so, what those services should look like. To fill this research gap, this study aims to examine the mental health, needs, and strengths of parents with ASD. Particular focus will be given to parental stress and difficulties in the areas of mentalization and emotion regulation, which can increase the risk of psychological comorbidities. Using a mixed-methods approach, the study will investigate to what extent an already established parenting program or an adaptation thereof might be suitable to address the specific requirements of autistic parents and enhance their parenting skills.",
+          "source": "clinicaltrials",
+          "source_url": "https://clinicaltrials.gov/study/NCT06502054",
+          "publication_date": "2024-09-01",
+          "authors": "Universit\u00e4tsklinikum Hamburg-Eppendorf",
+          "venue": "ClinicalTrials.gov"
+        },
+        {
           "score": 0.769,
           "title": "Research Priorities in Autism From a Clinical Setting: Voices of Autistic Adults and Families of Children and Adolescents With Autism Spectrum Disorder.",
           "text": "This study explored the research priorities of autistic adults and families of children and adolescents with autism spectrum disorder within a hospital-based diagnostic service in Spain. Using a mixed-methods design with interviews and a survey aligned with the Spanish Autism Strategic Plan (2023-2027), 42 participants shared what research they consider most relevant. Both groups prioritized applied research that improves daily life-communication, sensory processing, flexibility, mental health, education, employment, and quality of life. Families also emphasized biomedical topics such as genetics, microbiota, and pharmacological treatments, noting that etiological research should enhance well-being rather than aim to \"cure\" autism. Autistic adults highlighted the need for more accurate and timely diagnosis, especially for women and late-diagnosed adults, as well as research on masking, autonomy, workplace adaptations, and independent living. Participants perceived limited real-world impact from current autism research due to poor dissemination and scarce practical application, yet interest in future involvement was high, with many willing to collaborate or act as co-researchers. The study shows that participatory research can be successfully embedded in clinical settings and underscores the need for a national research agenda grounded in lived experience and focused on improving everyday well-being.Lay AbstractThis study aimed to identify which research topics are most important to autistic adults and to families of children and adolescents with autism spectrum disorder in Spain. Participants were also asked for their views on publicly funded autism research projects from 2020 to 2023 in order to assess whether funding priorities align with what they consider most relevant. A total of 42 people took part (23 family members and 19 autistic adults), all invited through a hospital-based autism diagnostic program in Barcelona. Data were collected through interviews and a survey based on the Spanish Strategic Plan for Autism (2023-2027). Both families and autistic adults agreed that the most useful research is that which improves daily life, particularly in areas such as communication, flexibility, sensory processing, education, employment, mental health, and quality of life. Studies on the causes or genetics of autism were also seen as relevant, provided their goal is to improve the quality of life of autistic people and their families, rather than the eradication of autism. Families placed greater importance on professional training and good health care practices, whereas autistic adults emphasized the need for research on independence, aging, and sensory experiences. Nearly all participants had previously taken part in research and showed strong interest in continuing to do so. Many autistic adults expressed a desire to participate not only as subjects but also as collaborators or co-researchers. This study demonstrates that participatory research can be conducted within a clinical setting, integrating the voices of autistic people and their families into the health care system itself. This approach helps build a more inclusive, respectful, and practically useful autism science.",
@@ -401,32 +411,12 @@
           "publication_date": "2026-11",
           "authors": "Gisbert-Gustemps L, Mart\u00ednez-Ram\u00edrez M, Seti\u00e9n-Ramos I et al.",
           "venue": "Autism : the international journal of research and practice"
-        },
-        {
-          "score": 0.768,
-          "title": "On the Spectrum: High-Functioning Autism and Its Contemporary Relevance.",
-          "text": "With publication of the Diagnostic and Statistical Manual of Mental Disorders, fifth edition (DSM-5) in 2013, autism's prevalence in the United States nearly doubled to more than 2% of the population. In reconceptualizing the condition, DSM-5 collapsed 4 diagnoses into 1 diagnosis: autism spectrum disorder. What the 4 had in common were deficits in 2 broad areas: restricted, repetitive behaviors or interests; and deficits in social communication. Three of the 4 were severe forms easily recognized in childhood. The fourth, constituting most of the increase in prevalence, was Asperger disorder, or high-functioning autism, frequently going undiagnosed until adulthood. These patients typically have fluent language, intact intellect, and highly developed compensatory strategies including social \"masking.\" The adult diagnosis is manifested in struggles to maintain employment or friendships both platonic and intimate. Nonpsychiatric providers are likely to encounter patients with autism spectrum disorder seeking care for myriad comorbid psychiatric and physical problems. Complicating matters is that many adult psychiatrists are unfamiliar with what was until recently the purview of child psychiatrists. Autism has neither cure nor specific pharmacologic treatments, but addressing comorbidities, with psychiatric and medical referrals where indicated, mitigates suffering. Services targeting employment and educational support, occupational therapy focused on activities of daily living, and skill-based psychotherapies that aim to improve social interactions can reduce stress and anxiety while enhancing function, reducing isolation, and encouraging satisfying relationships.",
-          "source": "pubmed",
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42065701/",
-          "publication_date": "2026-05",
-          "authors": "Bostwick JM, McKean AJS",
-          "venue": "Mayo Clinic proceedings"
         }
       ]
     },
     {
       "question": "What clinical trials are studying autism therapies?",
       "results": [
-        {
-          "score": 0.762,
-          "title": "Integrated Platform for Measuring and Reducing Symptoms of Autism Spectrum Disorder",
-          "text": "Conditions: Autism Spectrum Disorder. Phase: NA. This study will consist of a randomized, double-blind, sham-controlled clinical trial at SUNY Upstate Medical University and Mt. Sinai Medical Center with 80 autistic children evaluating the effects of transcranial photobiomodulation (tPBM) on multiple clinically validated scales.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT06006637",
-          "publication_date": "2023-10-17",
-          "authors": "State University of New York - Upstate Medical University",
-          "venue": "ClinicalTrials.gov"
-        },
         {
           "score": 0.761,
           "title": "Past, present, and future of non-pharmacological interventions for autism spectrum disorder: A global bibliometric and thematic analysis (2001-2025).",
@@ -438,23 +428,33 @@
           "venue": "Medicine"
         },
         {
-          "score": 0.759,
-          "title": "A Trial of CM-AT in Children With Autism",
-          "text": "Conditions: Autism. Phase: PHASE3. The purpose of this study is to determine whether CM-AT is safe and effective in treating the core symptoms of autism.",
-          "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT00881452",
-          "publication_date": "2009-05",
-          "authors": "Curemark",
-          "venue": "ClinicalTrials.gov"
+          "score": 0.757,
+          "title": "Pharmacological evaluation frameworks in autism spectrum disorder: Methodological and neurobiological considerations.",
+          "text": "Autism spectrum disorder (ASD) is a heterogeneous neurodevelopmental condition characterized by persistent deficits in social communication and interaction, alongside restricted and repetitive behaviors. Despite substantial advances in genetics, neurobiology and neuroimaging, no pharmacological treatment currently addresses the core symptoms of ASD. Existing medications primarily target associated behavioral disturbances such as irritability, aggression and hyperactivity. This narrative review synthesizes contemporary neurobiological findings, methodological challenges and evolving clinical trial frameworks relevant to the evaluation of emerging pharmacotherapies in ASD. Particular emphasis is placed on biomarker-informed stratification, rigorous trial design and developmental timing as critical determinants of therapeutic success. Advances in molecular genetics, systems neuroscience and multimodal biomarker integration highlight the need for precision medicine approaches that align pharmacological targets with underlying neurodevelopmental mechanisms. Strengthening methodological rigor while maintaining ethical and neurodiversity-affirming principles will be essential to advancing effective pharmacological interventions for ASD.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42436630/",
+          "publication_date": "2026-09",
+          "authors": "Bourin M",
+          "venue": "Pakistan journal of pharmaceutical sciences"
         },
         {
-          "score": 0.758,
-          "title": "Promoting Resilience in Teens With ASD",
-          "text": "Conditions: Autism Spectrum Disorder. Phase: NA. Interventions for Autism Spectrum Disorder (ASD) are almost uniformly costly and time-intensive, blunting dissemination of intervention and stymying opportunities to make scalable impact. This study offers the first pilot randomized controlled trial (RCT) of whether a single session intervention, shown to reduce internalizing problems in typically-developing youth, may improve core and co-occuring symptoms of ASD.",
+          "score": 0.756,
+          "title": "Drug development in autism spectrum disorder: genetic heterogeneity, failed trials, and the case for stratified pharmacotherapy.",
+          "text": "Despite three decades of clinical trials, no pharmacological treatment has shown consistent efficacy for the core features of autism spectrum disorder (ASD), and regulatory approvals remain limited to risperidone and aripiprazole for severe irritability. This limited efficacy likely reflects a mismatch between underlying biology and broad trial designs. ASD is a clinically defined neurodevelopmental condition with marked etiologic heterogeneity, shaped by highly polygenic liability and a long tail of rare, often de novo , high-impact variants. Genomic studies implicate synaptic signaling, chromatin regulation, and excitatory-inhibitory processes, but this partial biological convergence does not support a single therapeutic target across the diagnostic spectrum. Debate over environmental risk factors, including prenatal acetaminophen exposure, also shows how weak causal inference can distort research priorities. We propose three priorities for ASD pharmacotherapy: genetically stratified mechanism-linked interventions, pharmacogenomics-informed symptomatic prescribing, and trials using validated or biomarker-informed endpoints that capture outcomes regarded as meaningful by autistic people.",
+          "source": "pubmed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42127326/",
+          "publication_date": "2026-09-01",
+          "authors": "Bortoletto R, Fanelli G, Colizzi M",
+          "venue": "International clinical psychopharmacology"
+        },
+        {
+          "score": 0.752,
+          "title": "A Study to Evaluate the Efficacy and Safety of AST-001 in ASD Children",
+          "text": "Conditions: Autism Spectrum Disorder. Phase: PHASE3. 1. Study purpose: To demonstrate the superiority of AST-001 compared to placebo in improving core symptoms of autism spectrum disorder (ASD) in children with ASD. 2. Background: ASD is a neurodevelopmental disorder characterized by deficits in social communication and social interaction as well as restricted, repetitive patterns of behavior, interests, or activities. There are no approved medicines to treat the core symptom of ASD. Although these drugs and other psychotropic medications are associated with side effects, the use of psychotropic drugs to treat associated psychiatric comorbidities is common. AST-001 is developed to treat the core symptom of ASD. 3. Design: Multicenter, Randomized, Double-blind, Placebo-controlled, Phase 3 clinical trial followed by an Open-Label Extension Treatment Period",
           "source": "clinicaltrials",
-          "source_url": "https://clinicaltrials.gov/study/NCT04208425",
-          "publication_date": "2019-01-07",
-          "authors": "Stony Brook University",
+          "source_url": "https://clinicaltrials.gov/study/NCT06333964",
+          "publication_date": "2023-08-29",
+          "authors": "Astrogen, Inc.",
           "venue": "ClinicalTrials.gov"
         }
       ]
